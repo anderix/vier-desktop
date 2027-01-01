@@ -6,6 +6,7 @@
 
 mod board;
 mod board_view;
+mod command_line;
 mod engine;
 mod game;
 mod palette;
@@ -24,6 +25,7 @@ const APP_ID: &str = "vier";
 const RESULT_DELAY_SECONDS: f64 = 1.0;
 
 fn main() -> eframe::Result {
+    command_line::answer();
     let viewport = egui::ViewportBuilder::default()
         .with_app_id(APP_ID)
         .with_title("Vier")
